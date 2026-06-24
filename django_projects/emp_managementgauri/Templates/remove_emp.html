@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove Employee</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background: linear-gradient(135deg,#1e3c72,#2a5298);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .remove-card{
+            width: 650px;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .card-header{
+            background: #dc3545;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .card-body{
+            padding: 30px;
+            text-align: center;
+        }
+
+        .dropdown-toggle{
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            border-radius: 10px;
+        }
+
+        .dropdown-menu{
+            width: 100%;
+        }
+
+        .dropdown-item{
+            padding: 12px;
+            transition: 0.3s;
+        }
+
+        .dropdown-item:hover{
+            background-color: #dc3545;
+            color: white;
+        }
+
+        h2{
+            margin: 0;
+        }
+
+        .warning-text{
+            color: #6c757d;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="remove-card">
+
+    <div class="card-header">
+        <h2>Remove Employee</h2>
+    </div>
+
+    <div class="card-body">
+
+        <p class="warning-text">
+            Select an employee from the dropdown list below.
+        </p>
+
+        <div class="dropdown">
+            <button class="btn btn-danger dropdown-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false">
+
+                Choose Employee To Be Removed
+
+            </button>
+
+            <ul class="dropdown-menu">
+
+                {% for emp1 in emps %}
+
+                <li>
+                    <a class="dropdown-item"
+                       href="/remove_emp/{{emp1.id}}">
+
+                        {{emp1.first_name}} {{emp1.last_name}}
+
+                    </a>
+                </li>
+
+                {% endfor %}
+
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'CSS/demo.css' %}">
+    <style>
+        /* Body styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    margin-top: 50px;
+    font-size: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+}
+
+/* Navigation list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 50px;
+}
+
+/* List items */
+ul li {
+    display: inline-block;
+    margin: 15px;
+}
+
+/* Links */
+ul li a {
+    text-decoration: none;
+    color: white;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    transition: 0.3s ease;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Hover effect */
+ul li a:hover {
+    background: white;
+    color: #1e3c72;
+    transform: scale(1.1);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+    </style>
+</head>
+<body>
+    <h1>Welcome to YBIT NEWS PORTAL</h1>
+    <ul>
+        <li><a href="/movies">Movies</a></li>
+        <li><a href="/sports">Sports</a></li>
+        <li><a href="/politics">Politics</a></li>
+    </ul>
+</body>
+</html>
